@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://dhyanamshah.github.io/sitemap.xml
