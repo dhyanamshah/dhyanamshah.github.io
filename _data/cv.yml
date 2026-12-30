@@ -1,8 +1,8 @@
 cv:
   name: Dhyanam Shah
   label: Electrical Engineering Student
-  email: dshah207@asu.edu
-  location: Phoenix, Arizona
+  email: dhyanamshah222[at]gmail[dot]com
+  location: 
   social_networks:
     - network: GitHub
       username: dhyanamshah
@@ -23,19 +23,25 @@ cv:
         start_date: 2026-09
         end_date: present
         highlights:
-          - Designing the Electrical Power System architecture for PyroSat, a 3U CubeSat wildfire-monitoring concept.
-          - Working on solar and battery sizing, power budgets and power distribution PCB design.
+          - Developing a mission-specific Electrical Power System (EPS) architecture for PyroSat, a 3U CubeSat wildfire-monitoring
+            mission, adapting and evaluating the existing SquidSat spacecraft bus.
+          - Engineering PyroSat’s electrical power architecture by modeling solar generation, sizing battery and voltage regulation
+            requirements, and developing a custom power distribution PCB with integrated load switching, current sensing, fault
+            protection, and low-noise RF power delivery
+          - Evaluating subsystem integration and electrical reliability across GNSS-R, Zynq-7045 processing, thermal imaging,
+            ADCS, and S-band communications through power-budget analysis and hardware verification planning.
       - company: Team D.MechatronicX
         position: Competitive Robotics Engineer
         location: Mumbai, India
         start_date: 2024-12
         end_date: 2026-02
         highlights:
-          - Built gripper mechanisms and sensor-based line-following navigation.
-          - Integrated Arduino/ESP32 with motor drivers and sensors.
+          - Engineered robotic manipulation systems (gripper mechanisms) for object handling, optimized for stability and precision
+            under variable terrain conditions.
+          - Integrated embedded systems (Arduino/ESP32) with motor drivers and sensor modules for real-time control and responsiveness.
     Skills:
       - name: Languages
-        keywords: [SystemVerilog, C, C++, Python, OpenCV]
+        keywords: [SystemVerilog, C++, Python, OpenCV]
       - name: Hardware
         keywords: [Architecture, Digital Logic, Embedded Systems, Microcontrollers]
       - name: Tools

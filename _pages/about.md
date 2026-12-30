@@ -17,8 +17,7 @@ latest_posts:
   enabled: false
 ---
 
-I'm an Electrical Engineering student at Arizona State University (class of 2030),
+Electrical Engineering student at Arizona State University,
 aiming for a career in semiconductors. I like building hardware from first principles.
 
-Right now I'm working on a simulated LLM decode accelerator and on the electrical
-power system for PyroSat, a 3U CubeSat concept at the Sun Devil Satellite Laboratory.
+Exploring systems at every layer from hardware creation to hardware optimization in AI, computing and intelligent systems.
