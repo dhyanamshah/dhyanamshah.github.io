@@ -1,13 +1,12 @@
 ---
 layout: page
-title: submenus
-nav: false
-nav_order: 8
+title: more
+nav: true
+nav_order: 4
 dropdown: true
 children:
-  - title: bookshelf
-    permalink: /books/
-  - title: divider
-  - title: blog
-    permalink: /blog/
+  - title: repositories
+    permalink: /repositories/
+  - title: cv
+    permalink: /cv/
 ---
